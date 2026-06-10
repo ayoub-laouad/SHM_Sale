@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Catégories - Scoutisme Hassania Marocain</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* --- NOUVEAUX Styles pour la Page Catégories (Version 2) --- */
+
+        /* Hero banner des pages intérieures (inchangé) */
+        .page-hero-small {
+            height: 35vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--color-white);
+            background-size: cover;
+            background-position: center;
+        }
+
+        .page-hero-small::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .page-hero-small h1 {
+            position: relative;
+            z-index: 1;
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        /* Structure des sections, comme sur le site d'exemple */
+        .category-section {
+            padding: 80px 0;
+            /* La couleur de fond par défaut est celle du body */
+        }
+
+        /* Une section sur deux aura un fond blanc pour l'alternance */
+        .category-section:nth-of-type(even) {
+            background-color: var(--color-white);
+        }
+
+        .category-container {
+            display: flex;
+            align-items: center;
+            gap: 60px; /* Espace entre l'image et le texte */
+        }
+
+        /* Classe pour inverser l'ordre : texte à gauche, image à droite */
+        .category-section.reverse .category-container {
+            flex-direction: row-reverse;
+        }
+
+        /* Le conteneur de l'image et du texte prendront chacun la moitié de l'espace */
+        .category-image,
+        .category-text {
+            flex: 1;
+        }
+
+        .category-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            display: block;
+        }
+
+        .category-logo {
+            height: 70px;
+            margin-bottom: 15px;
+        }
+
+        .category-text h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin: 0;
+        }
+
+        .category-text h5 {
+            font-size: 1.2rem;
+            color: var(--color-text);
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .category-text h5 span {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+
+        .category-text p {
+            color: var(--color-light-text);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* --- Responsive pour la Page Catégories --- */
+        @media (max-width: 768px) {
+            .category-section {
+                padding: 50px 0;
+            }
+
+            .category-container,
+            .category-section.reverse .category-container {
+                flex-direction: column; /* On empile image et texte sur mobile */
+                text-align: center;
+                gap: 30px;
+            }
+            
+            .category-logo {
+                margin: 0 auto 15px; /* Centrer le logo */
+            }
+
+            .category-text h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- On garde exactement le même header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-group">
+                <img src="Logo Scoutisme.jpg" alt="Logo Scoutisme" class="logo">
+                <div class="header-text">
+                    <h1>الكشفية الحسنية المغربية</h1>
+                    <p>Scoutisme Hassania Marocain</p>
+                    <span>فرع سلا</span>
+                </div>
+                <img src="Logo Marocain.jpg" alt="Logo Marocain" class="logo">
+            </div>
+            
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li></li>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#">Actualités</a></li>
+                    <li class="dropdown">
+                        <a href="#">SHM Salé <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Mission</a></li>
+                            <li><a href="#">Histoire</a></li>
+                            <li><a href="#">Structure</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="categories.html">Catégories</a></li>
+                    <li><a href="#">Anachid & Sihates</a></li>
+                    <li><a href="#">Activités</a></li>
+                    <li><a href="#">Espace Membre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Un "hero" plus petit, spécifique à la page -->
+        <section class="page-hero-small" style="background-image: url('Bannière avec des scouts.jpg');">
+            <h1>Découvrez Nos Catégories</h1>
+        </section>
+
+        <!-- Catégorie 1: Bourgeons -->
+        <section class="category-section">
+            <div class="container category-container">
+                <div class="category-image">
+                    <img src="Bannière avec des scouts.jpg" alt="Scouts Bourgeons">
+                </div>
+                <div class="category-text">
+                    <img src="Logo Scoutisme.jpg" alt="Logo Bourgeons" class="category-logo">
+                    <h2>Les Bourgeons</h2>
+                    <h5>Tranche d'âge : <span>6 - 8 ans</span></h5>
+                    <p>C'est ici que l'aventure scoute commence ! À travers le jeu, les contes et les activités en plein air, les Bourgeons découvrent le monde qui les entoure, apprennent à vivre en communauté et développent leur créativité et leur curiosité.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catégorie 2: Lionceaux / Fleurs -->
+        <section class="category-section reverse">
+             <div class="container category-container">
+                <div class="category-image">
+                    <img src="Bannière avec des scouts.jpg" alt="Scouts Lionceaux et Fleurs">
+                </div>
+                <div class="category-text">
+                    <img src="Logo Scoutisme.jpg" alt="Logo Lionceaux" class="category-logo">
+                    <h2>Lionceaux & Fleurs</h2>
+                    <h5>Tranche d'âge : <span>8 - 12 ans</span></h5>
+                    <p>La meute et la ronde sont au cœur de la vie des Lionceaux et des Fleurs. Ils explorent la nature, apprennent les techniques de base du scoutisme et grandissent ensemble en suivant la loi de la jungle et les valeurs de partage et d'entraide.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catégorie 3: Scouts / Guides -->
+        <section class="category-section">
+             <div class="container category-container">
+                <div class="category-image">
+                    <img src="Bannière avec des scouts.jpg" alt="Scouts et Guides">
+                </div>
+                <div class="category-text">
+                    <img src="Logo Scoutisme.jpg" alt="Logo Scouts" class="category-logo">
+                    <h2>Scouts & Guides</h2>
+                    <h5>Tranche d'âge : <span>12 - 15 ans</span></h5>
+                    <p>L'aventure prend une nouvelle dimension ! En patrouille, les Scouts et Guides organisent leurs propres projets, partent en exploration et développent leur sens des responsabilités. C'est l'âge de l'autonomie et des grands défis en équipe.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Vous pouvez continuer à ajouter les autres catégories ici en alternant les sections normales et celles avec la classe "reverse" -->
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                 <img src="Logo Scoutisme.jpg" alt="Logo Scoutisme Footer" class="footer-logo">
+                 <p>Scoutisme Hassania Marocain - Branche Salé</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +212 7 00 00 00 00</p>
+                <p><i class="fas fa-envelope"></i> contact@shmsale.ma</p>
+            </div>
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <a href="https://www.facebook.com/profile.php?id=61571589740582" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/shm.sale/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@shmsale" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Scoutisme Hassania Marocain - Salé. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const body = document.body;
+
+        menuToggle.addEventListener('click', () => {
+            // Ajoute ou retire la classe 'nav-open' sur le body
+            body.classList.toggle('nav-open');
+        });
+    </script>
+
+</body>
+</html>

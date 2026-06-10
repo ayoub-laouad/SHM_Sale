@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoutisme Hassania Marocain - Salé</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Polices Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-group">
+                <img src="Logo Scoutisme.jpg" alt="Logo Scoutisme" class="logo">
+                <div class="header-text">
+                    <h1>الكشفية الحسنية المغربية</h1>
+                    <p>Scoutisme Hassania Marocain</p>
+                    <span>فرع سلا</span>
+                </div>
+                <img src="Logo Marocain.jpg" alt="Logo Marocain" class="logo">
+            </div>
+            
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#">Actualités</a></li>
+                    <li class="dropdown">
+                        <a href="#">SHM Salé <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Mission</a></li>
+                            <li><a href="#">Histoire</a></li>
+                            <li><a href="#">Structure</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="categories.html">Catégories</a></li>
+                    <li><a href="anachid.html">Anachid & Sihates</a></li>
+                    <li><a href="#">Activités</a></li>
+                    <li><a href="#">Espace Membre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>ÉVEILLEZ VOTRE POTENTIEL</h2>
+                <p>Aventures, Apprentissage & Communauté</p>
+                <a href="#mot-chef" class="btn">Qui sommes-nous?</a>
+            </div>
+        </section>
+
+        <div class="wave-separator">
+            <img src="wavesOpacity.svg" alt="Séparateur en vagues" style="display:block; width:100%; height:auto;">
+        </div>
+        
+        <section id="mot-chef" class="content-section">
+            <div class="container">
+                <div class="mot-chef-grid">
+                    <div class="mot-chef-image">
+                        <img src="Chef de Branche.jpg" alt="Chef de Branche">
+                    </div>
+                    <div class="mot-chef-text">
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Mot du Chef de Branche</h2>
+                        <p>Nos initiatives en matière de formation et d’engagement s’inscrivent dans le cadre de la mission mondiale du scoutisme et des orientations de notre association. Notre but principal est de faire de nos jeunes des personnes compétentes, citoyennes, responsables et ayant toutes les capacités requises à participer au nouveau modèle de développement national et à intégrer l’économie du savoir.</p>
+                        <p><strong>Abdelilah BEDDAA</strong><br><em>Chef de la Branche de Salé</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="actualites" class="content-section" style="background-color: var(--color-white);">
+            <div class="container">
+                <h2 class="section-title">Nos Actualités</h2>
+                <div class="news-grid">
+                    <div class="news-card">
+                        <img src="Camp d'Été.jpeg" alt="Camp d'Été" class="news-image">
+                        <div class="news-content">
+                            <span class="news-date">12 Juillet 2024</span>
+                            <h3 class="news-title">Camp d'Été 2024</h3>
+                            <p class="news-excerpt">Une aventure inoubliable en pleine nature pour développer l'autonomie et l'esprit d'équipe.</p>
+                        </div>
+                        <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                    <div class="news-card">
+                        <img src="Journée Nettoyage Plage.jpg" alt="Journée de nettoyage" class="news-image">
+                        <div class="news-content">
+                             <span class="news-date">15 Juillet 2024</span>
+                            <h3 class="news-title">Journée Nettoyage de Plage</h3>
+                            <p class="news-excerpt">Un engagement citoyen pour la protection de notre environnement littoral.</p>
+                        </div>
+                        <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                    <div class="news-card">
+                        <img src="Atelier de Premiers Secours.jpg" alt="Atelier de secourisme" class="news-image">
+                        <div class="news-content">
+                             <span class="news-date">19 Juillet 2024</span>
+                            <h3 class="news-title">Atelier de Premiers Secours</h3>
+                            <p class="news-excerpt">Apprendre les gestes qui sauvent, une compétence essentielle pour tout scout.</p>
+                        </div>
+                        <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                    <div class="news-card">
+                        <img src="https://via.placeholder.com/400x250" alt="Événement 4" class="news-image">
+                        <div class="news-content">
+                            <span class="news-date">25 Juillet 2024</span>
+                            <h3 class="news-title">Randonnée en Montagne</h3>
+                            <p class="news-excerpt">Une journée d'exploration et de dépassement de soi dans les magnifiques paysages de l'Atlas.</p>
+                        </div>
+                        <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                    <div class="news-card">
+                        <img src="https://via.placeholder.com/400x250" alt="Événement 5" class="news-image">
+                        <div class="news-content">
+                            <span class="news-date">02 Août 2024</span>
+                            <h3 class="news-title">Veillée et Feu de Camp</h3>
+                            <p class="news-excerpt">Une soirée mémorable de chants, de contes et de partage autour du feu.</p>
+                        </div>
+                        <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                    <div class="news-card">
+                         <img src="https://via.placeholder.com/400x250" alt="Événement 6" class="news-image">
+                        <div class="news-content">
+                            <span class="news-date">10 Août 2024</span>
+                            <h3 class="news-title">Atelier de Topographie</h3>
+                            <p class="news-excerpt">Apprendre à lire une carte et à s'orienter, des savoirs scouts essentiels.</p>
+                        </div>
+                         <div class="btn-div"><a href="#" class="btn btn-card">Lire Plus</a></div>
+                    </div>
+                </div>
+                <div class="see-all-btn-container">
+                    <a href="actualites.html" class="btn">Voir toutes les actualités</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container stats-container">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="350">0</h3>
+                    <p>Membres Actifs</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p>Activités par an</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="6">0</h3>
+                    <p>Catégories</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="40">0</h3>
+                    <p>Chefs & Bénévoles</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section final-section">
+            <div class="container final-grid">
+                <div id="contact" class="contact-section">
+                    <h2 class="section-title" style="text-align: left;">Contactez-nous !</h2>
+                    <p class="section-subtitle" style="text-align: left; margin: -30px 0 30px;">Une question ? Une suggestion ? N'hésitez pas à nous écrire.</p>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Votre Nom" required>
+                            <input type="email" placeholder="Votre Email" required>
+                        </div>
+                        <input type="text" placeholder="Sujet" required>
+                        <textarea placeholder="Votre Message" rows="6" required></textarea>
+                        <button type="submit" class="btn">Envoyer le Message</button>
+                    </form>
+                </div>
+                
+                <div class="mouvement-card">
+                    <h3>Notre Mouvement</h3>
+                    <p>Le scoutisme est une école de vie qui vise à former des citoyens actifs, utiles et heureux. À travers nos activités, nous transmettons des valeurs de partage, de respect, d'engagement et d'autonomie.</p>
+                    <div class="action-buttons">
+                        <a href="#" class="btn btn-action">Notre Histoire</a>
+                        <a href="#" class="btn btn-action">Structure</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                 <img src="Logo Scoutisme Footer.jpg" alt="Logo Scoutisme Footer" class="footer-logo">
+                 <p>Scoutisme Hassania Marocain - Branche Salé</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +212 7 00 00 00 00</p>
+                <p><i class="fas fa-envelope"></i> contact@shmsale.ma</p>
+            </div>
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <a href="https://www.facebook.com/profile.php?id=61571589740582" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/shm.sale/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@shmsale" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Scoutisme Hassania Marocain - Salé. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const body = document.body;
+        menuToggle.addEventListener('click', () => {
+            body.classList.toggle('nav-open');
+        });
+
+        const statsSection = document.getElementById('stats');
+        const statNumbers = document.querySelectorAll('.stat-number');
+        const startAnimation = (entry) => {
+            if (entry.isIntersecting) {
+                statNumbers.forEach(counter => {
+                    const animate = () => {
+                        const target = +counter.getAttribute('data-target');
+                        const count = +counter.innerText;
+                        const increment = target / 100; // Speed of animation
+
+                        if (count < target) {
+                            counter.innerText = `${Math.ceil(count + increment)}`;
+                            setTimeout(animate, 20);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    animate();
+                });
+                observer.unobserve(statsSection);
+            }
+        };
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => startAnimation(entry));
+        }, { threshold: 0.5 });
+        
+        observer.observe(statsSection);
+    </script>
+
+</body>
+</html>

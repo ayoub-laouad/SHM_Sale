@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Le titre de la page est différent -->
+    <title>Nos Catégories - Scoutisme Hassania Marocain</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Polices Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- On réutilise exactement le même header que sur la page d'accueil -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-group">
+                <img src="Logo Scoutisme.jpg" alt="Logo Scoutisme" class="logo">
+                <div class="header-text">
+                    <h1>الكشفية الحسنية المغربية</h1>
+                    <p>Scoutisme Hassania Marocain</p>
+                    <span>فرع سلا</span>
+                </div>
+                <img src="Logo Marocain.jpg" alt="Logo Marocain" class="logo">
+            </div>
+            
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-xmark"></i>
+            </button>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#">Actualités</a></li>
+                    <li class="dropdown">
+                        <a href="#">SHM Salé <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Mission</a></li>
+                            <li><a href="#">Histoire</a></li>
+                            <li><a href="#">Structure</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="categories.html">Catégories</a></li>
+                    <li><a href="anachid.html">Anachid & Sihates</a></li>
+                    <li><a href="#">Activités</a></li>
+                    <li><a href="#">Espace Membre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Un "hero" plus petit, spécifique à la page -->
+        <section class="page-hero-small" style="background-image: url('Bannière avec des scouts.jpg');">
+            <h1>Découvrez Nos Catégories</h1>
+        </section>
+
+        <!-- Section principale pour lister les catégories -->
+        <section id="categories-list" class="content-section">
+            <div class="container">
+
+                <!-- Catégorie 1: Bourgeons -->
+                <section class="category-section">
+                    <div class="category-image-container">
+                        <img src="Bourgeons.jpg" alt="Scouts Bourgeons" class="category-photo">
+                        <img src="Logo Lionceaux.jpg" alt="Logo Bourgeons" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Les Bourgeons</h2>
+                        <h5>Tranche d'âge : <span>6 - 8 ans</span></h5>
+                        <p>C'est ici que l'aventure scoute commence ! À travers le jeu, les contes et les activités en plein air, les Bourgeons découvrent le monde qui les entoure, apprennent à vivre en communauté et développent leur créativité et leur curiosité.</p>
+                    </div>
+                </section>
+
+                <!-- Catégorie 2: Lionceaux / Fleurs -->
+                <section class="category-section reverse">
+                    <div class="category-image-container">
+                        <img src="Lionceaux et Fleurs.jpg" alt="Scouts Lionceaux et Fleurs" class="category-photo">
+                        <img src="Logo Lionceaux.jpg" alt="Logo Lionceaux" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Lionceaux & Fleurs</h2>
+                        <h5>Tranche d'âge : <span>8 - 12 ans</span></h5>
+                        <p>La meute et la ronde sont au cœur de la vie des Lionceaux et des Fleurs. Ils explorent la nature, apprennent les techniques de base du scoutisme et grandissent ensemble en suivant la loi de la jungle et les valeurs de partage et d'entraide.</p>
+                    </div>
+                </section>
+
+                <!-- Catégorie 3: Scouts / Guides -->
+                <section class="category-section">
+                    <div class="category-image-container">
+                            <img src="Scouts et Guides.jpg" alt="Scouts et Guides" class="category-photo">
+                            <img src="Logo Scouts.jpg" alt="Logo Scouts" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Scouts & Guides</h2>
+                        <h5>Tranche d'âge : <span>12 - 15 ans</span></h5>
+                        <p>L'aventure prend une nouvelle dimension ! En patrouille, les Scouts et Guides organisent leurs propres projets, partent en exploration et développent leur sens des responsabilités. C'est l'âge de l'autonomie et des grands défis en équipe.</p>
+                    </div>
+                </section>
+                
+                <!-- Catégorie 4: Pionniers / Pionnières -->
+                <section class="category-section reverse">
+                    <div class="category-image-container">
+                        <img src="Pionniers et Pionnières.jpg" alt="Scouts Pionniers et Pionnières" class="category-photo">
+                        <img src="Logo Pionniers.jpg" alt="Logo Pionniers" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Pionniers & Pionnières</h2>
+                        <h5>Tranche d'âge : <span>15 - 18 ans</span></h5>
+                        <p>Le temps des Pionniers et Pionnières est celui des grands projets et du service. Ils montent des "entreprises" ambitieuses, utiles à la communauté, et s'engagent activement dans la société. C'est le moment de mettre ses compétences au service des autres.</p>
+                    </div>
+                </section>
+
+                <!-- Catégorie 5: Routiers / Routières -->
+                <section class="category-section">
+                    <div class="category-image-container">
+                        <img src="Routiers et Routières.jpg" alt="Scouts Routiers et Routières" class="category-photo">
+                        <img src="Logo Rovers.jpg" alt="Logo Routiers" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Routiers & Routières</h2>
+                        <h5>Tranche d'âge : <span>18 - 25 ans</span></h5>
+                        <p>La Route est un cheminement personnel et en équipe. Les Routiers et Routières approfondissent leur engagement scout, se forment pour devenir des adultes responsables et actifs, et vivent des expériences fortes basées sur le voyage, la rencontre et le service durable.</p>
+                    </div>
+                </section>
+
+                <!-- Catégorie 6: Chefs (Maîtrise) -->
+                <section class="category-section reverse">
+                    <div class="category-image-container">
+                        <img src="Chefs et Cheftaines.jpg" alt="Chefs et Cheftaines" class="category-photo">
+                        <img src="Logo Scoutisme.jpg" alt="Logo Chefs" class="category-logo">
+                    </div>
+                    <div class="category-text-container">
+                        <h2>Les Chefs (La Maîtrise)</h2>
+                        <h5>Rôle : <span>Encadrement & Formation</span></h5>
+                        <p>Bénévoles et passionnés, les chefs et cheftaines forment la Maîtrise. Ils sont le moteur de la branche, dédiant leur temps et leur énergie à l'éducation des jeunes. Leur mission est d'accompagner, de former et de garantir la qualité du scoutisme proposé.</p>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                 <img src="Logo Scoutisme Footer.jpg" alt="Logo Scoutisme Footer" class="footer-logo">
+                 <p>Scoutisme Hassania Marocain - Branche Salé</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-phone"></i> +212 7 00 00 00 00</p>
+                <p><i class="fas fa-envelope"></i> contact@shmsale.ma</p>
+            </div>
+            <div class="footer-social">
+                <h4>Suivez-nous</h4>
+                <a href="https://www.facebook.com/profile.php?id=61571589740582" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/shm.sale/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@shmsale" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Scoutisme Hassania Marocain - Salé. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const body = document.body;
+
+        menuToggle.addEventListener('click', () => {
+            // Ajoute ou retire la classe 'nav-open' sur le body
+            body.classList.toggle('nav-open');
+        });
+    </script>
+
+</body>
+</html>
